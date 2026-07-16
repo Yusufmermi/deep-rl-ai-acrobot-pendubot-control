@@ -1,0 +1,27 @@
+# Python Environments
+venv/
+env/
+.env
+
+# Cache and Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and Checkpoints
+logs/
+.tensorboard/
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+
+# DO NOT IGNORE TRAINED MODELS (.pth, .zip)
+# We want these in the repository so employers can run the code immediately
+!*.pth
+!*.zip
